@@ -2,13 +2,13 @@
 
 **Technical Data Analyst in London: healthcare data, data quality, SQL, Python and Snowflake**
 
-I find out whether data can be trusted, fix what can't, and turn the rest into clear answers. I'm a Graduate Strategic Insight Analyst at EVOLVE, with an MSc in Data Science (Distinction) and a BSc in Mathematics.
+I check whether data can be trusted, fix the problems, and turn it into clear answers. I'm a Graduate Strategic Insight Analyst at EVOLVE, with an MSc in Data Science (Distinction) and a BSc in Mathematics.
 
 ## Featured projects
 
 | Project | What it shows | Tools |
 |---|---|---|
-| **[Clinical Safety Data Quality](https://github.com/ReshmaAnila/clinical-safety-data-quality)** | 13 automated checks on clinical trial data. Found that only 3 of 36 serious event records were flagged as serious | SQL, DuckDB, Python |
+| **[Clinical Safety Data Quality](https://github.com/ReshmaAnila/clinical-safety-data-quality)** | 13 automated checks on public clinical trial test data. Found that only 3 of 36 serious event records were flagged as serious | SQL, DuckDB, Python |
 | **[UK Gender Pay Gap](https://github.com/ReshmaAnila/uk-gender-pay-gap-analysis)** | 48,580 employer reports. The headline trend pointed the wrong way, and a like-for-like comparison corrected it | SQL, Python |
 
 ## Experience in brief
