@@ -1,31 +1,35 @@
-# Hi, I'm Reshma
+# Hi, I'm Reshma 👋
 
-**Data Analyst | MSc Data Science (Distinction) | SQL, Python & Power BI | Business Intelligence, Data Quality & Machine Learning**
+I'm a data analyst in London, working mostly with SQL, Python and Power BI.
 
-I check whether data can be trusted, fix the problems, and turn it into clear answers. I'm based in London, with experience in commercial intelligence and healthcare data.
+I studied maths before I moved into data, so when I see a number, my first question is "how was this worked out?" That question has followed me from 50,000 healthcare claims records to commercial reports for senior decision-makers. My favourite part of the job is the moment a result looks wrong and I get to find out why.
 
-## Featured projects
+## Projects
 
-| Project | What I found | Tools |
-|---|---|---|
-| **[Clinical Safety Data Quality](https://github.com/ReshmaAnila/clinical-safety-data-quality)** | In public clinical trial test data, only 3 of 36 serious event records were flagged as serious | SQL, DuckDB, Python |
-| **[Credit Card Risk Analytics](https://github.com/ReshmaAnila/credit-card-risk-analytics)** | Default risk doubles between one and two months late, and the riskiest 20% of clients hold about half of defaults | SQL, Python, scikit-learn |
-| **[Dimensionality Reduction Benchmark](https://github.com/ReshmaAnila/dimensionality-reduction-benchmark)** | MSc research: t-SNE kept local structure best on all five image datasets, and UMAP grouped the digits most clearly | Python, scikit-learn, UMAP |
-| **[UK Petition Topic Classifier](https://github.com/ReshmaAnila/uk-petition-topic-classifier)** | Sorted 90% of unseen petitions into the right policy area, against 27% for always guessing the largest | Python, scikit-learn, TF-IDF |
-| **[UK Gender Pay Gap](https://github.com/ReshmaAnila/uk-gender-pay-gap-analysis)** | The headline trend across 48,580 reports pointed the wrong way, and a like-for-like comparison corrected it | SQL, Python, DAX |
-| **[River Boat Passenger Forecasting](https://github.com/ReshmaAnila/river-boat-passenger-forecasting)** | Predicted passenger numbers from journeys and weather, then found and fixed inputs that made the scores look too good | Python, scikit-learn, XGBoost |
+**From my MSc**
 
-**In progress:** retail and e-commerce analytics on the Olist dataset with SQL Server, Python and Power BI.
+- [Dimensionality reduction benchmark](https://github.com/ReshmaAnila/dimensionality-reduction-benchmark): my dissertation research. How much can you trust a 2D map of thousands of images? Compares PCA, t-SNE and UMAP on digits and faces.
+- [UK petition topic classifier](https://github.com/ReshmaAnila/uk-petition-topic-classifier): reads a public petition and suggests the right policy area. Correct 9 times out of 10.
 
-## Experience
+**Data analysis**
 
-- **EVOLVE, Graduate Strategic Insight Analyst (from March 2026):** requirements, data validation and analysis behind 100+ commercial intelligence reports, plus 6+ Power BI dashboards and a Streamlit app
-- **iDatalytics Inforark, Data Analyst Apprentice (2024):** profiled 50,000+ healthcare claims records, with root-cause analysis that cut avoidable claim rejections by 12%
+- [Clinical safety data quality](https://github.com/ReshmaAnila/clinical-safety-data-quality): 13 SQL checks on public clinical trial test data. Only 3 of 36 serious events had been flagged as serious.
+- [Credit card risk](https://github.com/ReshmaAnila/credit-card-risk-analytics): when does a late payment become a real problem? In this data, at the second missed month.
+- [UK gender pay gap](https://github.com/ReshmaAnila/uk-gender-pay-gap-analysis): the headline says the gap grew. Compare the same employers each year and it shrank.
+- [River boat passengers](https://github.com/ReshmaAnila/river-boat-passenger-forecasting): predicting how busy each stop will be, and why the first scores looked better than they should.
 
-## Skills
+**Next up:** a retail dashboard in Power BI and SQL Server, using the Olist online orders data.
 
-- **Analysis:** SQL, Python (Pandas, NumPy, scikit-learn), machine learning
-- **Business intelligence:** Power BI, Tableau, Streamlit
-- **Data engineering and quality:** Snowflake, dbt, ETL/ELT, data profiling, validation rules, root-cause analysis
+## Where I've worked
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/areshma21)
+At **EVOLVE** (from March 2026) I turned business questions into analysis for more than 100 commercial reports, and built Power BI dashboards and a Streamlit app to replace manual work. Before that, at **iDatalytics Inforark**, I traced why healthcare claims were being rejected, which helped cut avoidable rejections by 12%.
+
+I have an MSc in Data Science with Distinction from the University of Greenwich and a BSc in Mathematics from the University of Kerala.
+
+## Tools I use
+
+SQL, Python (pandas, NumPy, scikit-learn), Power BI, Tableau, Snowflake, dbt, Streamlit and AWS SageMaker
+
+## Say hello
+
+I'm always happy to talk about data, especially the messy kind. You can find me on [LinkedIn](https://www.linkedin.com/in/areshma21).
