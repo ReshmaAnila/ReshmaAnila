@@ -13,6 +13,7 @@ I check whether data can be trusted, fix the problems, and turn it into clear an
 | **[Dimensionality Reduction Benchmark](https://github.com/ReshmaAnila/dimensionality-reduction-benchmark)** | MSc research: t-SNE kept local structure best on all five image datasets, and UMAP grouped the digits most clearly | Python, scikit-learn, UMAP |
 | **[UK Petition Topic Classifier](https://github.com/ReshmaAnila/uk-petition-topic-classifier)** | Sorted 90% of unseen petitions into the right policy area, against 27% for always guessing the largest | Python, scikit-learn, TF-IDF |
 | **[UK Gender Pay Gap](https://github.com/ReshmaAnila/uk-gender-pay-gap-analysis)** | The headline trend across 48,580 reports pointed the wrong way, and a like-for-like comparison corrected it | SQL, Python, DAX |
+| **[River Boat Passenger Forecasting](https://github.com/ReshmaAnila/river-boat-passenger-forecasting)** | Predicted passenger numbers from journeys and weather, then found and fixed inputs that made the scores look too good | Python, scikit-learn, XGBoost |
 
 **In progress:** retail and e-commerce analytics on the Olist dataset with SQL Server, Python and Power BI.
 
