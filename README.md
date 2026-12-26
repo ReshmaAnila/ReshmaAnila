@@ -11,6 +11,7 @@ I check whether data can be trusted, fix the problems, and turn it into clear an
 | **[Clinical Safety Data Quality](https://github.com/ReshmaAnila/clinical-safety-data-quality)** | In public clinical trial test data, only 3 of 36 serious event records were flagged as serious | SQL, DuckDB, Python |
 | **[Credit Card Risk Analytics](https://github.com/ReshmaAnila/credit-card-risk-analytics)** | Default risk doubles between one and two months late, and the riskiest 20% of clients hold about half of defaults | SQL, Python, scikit-learn |
 | **[Dimensionality Reduction Benchmark](https://github.com/ReshmaAnila/dimensionality-reduction-benchmark)** | MSc research: t-SNE kept local structure best on all five image datasets, and UMAP grouped the digits most clearly | Python, scikit-learn, UMAP |
+| **[UK Petition Topic Classifier](https://github.com/ReshmaAnila/uk-petition-topic-classifier)** | Sorted 90% of unseen petitions into the right policy area, against 27% for always guessing the largest | Python, scikit-learn, TF-IDF |
 | **[UK Gender Pay Gap](https://github.com/ReshmaAnila/uk-gender-pay-gap-analysis)** | The headline trend across 48,580 reports pointed the wrong way, and a like-for-like comparison corrected it | SQL, Python, DAX |
 
 **In progress:** retail and e-commerce analytics on the Olist dataset with SQL Server, Python and Power BI.
