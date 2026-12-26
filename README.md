@@ -1,4 +1,4 @@
-# Hi, I'm Reshma 👋
+# Hi, I'm Reshma 
 
 **I'm a data analyst in London who looks for the numbers that seem right but aren't.**
 
