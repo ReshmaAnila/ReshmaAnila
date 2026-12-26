@@ -2,7 +2,7 @@
 
 I'm a data analyst based in London. I did my degree in maths at the University of Kerala, worked with healthcare claims data in India, and then came to the University of Greenwich for an MSc in Data Science, which I finished with a Distinction.
 
-I joined EVOLVE in March 2026 as a Graduate Strategic Insight Analyst. I've worked on over 100 commercial reports there and built Power BI dashboards and a small Streamlit app to cut down on manual work. Before that, at iDatalytics Inforark, I spent a lot of time working out why healthcare claims were being rejected.
+I joined EVOLVE in March 2026 as a Graduate Strategic Insight Analyst. I've worked on over 100 commercial reports there, and built six Power BI dashboards and a Streamlit app to cut down on manual work. Before that I was a Data Analyst Apprentice at iDatalytics Inforark. I went through more than 50,000 healthcare claims to work out why so many were being rejected, and the fixes brought avoidable rejections down by 12%.
 
 I mostly use SQL, Python and Power BI, and I've also worked with Snowflake, Tableau, dbt and AWS SageMaker.
 
