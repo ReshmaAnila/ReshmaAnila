@@ -4,7 +4,7 @@ I'm a data analyst based in London. I did my degree in maths at the University o
 
 From March 2026 I worked at EVOLVE as a Graduate Strategic Insight Analyst. I worked on over 100 commercial reports, and built six Power BI dashboards and a Streamlit app to cut down on manual work. Before that I was a Data Analyst Apprentice at iDatalytics Inforark. I went through more than 50,000 healthcare claims to work out why so many were being rejected, and the fixes brought avoidable rejections down by 12%.
 
-I mostly use SQL, Python and Power BI, and I've also worked with Snowflake, Tableau, dbt and AWS SageMaker.
+I mostly use SQL, Python, Excel and Power BI, and I've also worked with Snowflake, Tableau, dbt and AWS SageMaker.
 
 ## Projects
 
@@ -21,7 +21,7 @@ SQL checks on a public clinical trial test dataset. 36 event records met the rul
 ### Banking
 [Credit card defaults](https://github.com/ReshmaAnila/credit-card-risk-analytics)
 
-30,000 card clients, and the question of when a late payment turns into a default. About a third of people one month behind defaulted the next month. At two months it was more than two thirds. There's a simple risk model too, using SQL and scikit-learn.
+30,000 card clients, and the question of when a late payment turns into a default. About a third of people one month behind defaulted the next month. At two months it was more than two thirds. There's a simple risk model too, and an Excel workbook that turns its scores into a list of who to contact.
 
 ### Pay
 [UK gender pay gap](https://github.com/ReshmaAnila/uk-gender-pay-gap-analysis)
