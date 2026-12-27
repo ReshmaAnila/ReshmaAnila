@@ -2,11 +2,16 @@
 
 I'm a data analyst based in London. I did my degree in maths at the University of Kerala, worked with healthcare claims data in India, and then came to the University of Greenwich for an MSc in Data Science, which I finished with a Distinction.
 
-I joined EVOLVE in March 2026 as a Graduate Strategic Insight Analyst. I've worked on over 100 commercial reports there, and built six Power BI dashboards and a Streamlit app to cut down on manual work. Before that I was a Data Analyst Apprentice at iDatalytics Inforark. I went through more than 50,000 healthcare claims to work out why so many were being rejected, and the fixes brought avoidable rejections down by 12%.
+From March 2026 I worked at EVOLVE as a Graduate Strategic Insight Analyst. I worked on over 100 commercial reports, and built six Power BI dashboards and a Streamlit app to cut down on manual work. Before that I was a Data Analyst Apprentice at iDatalytics Inforark. I went through more than 50,000 healthcare claims to work out why so many were being rejected, and the fixes brought avoidable rejections down by 12%.
 
 I mostly use SQL, Python and Power BI, and I've also worked with Snowflake, Tableau, dbt and AWS SageMaker.
 
 ## Projects
+
+### Retail
+[Late deliveries at an online marketplace](https://github.com/ReshmaAnila/olist-delivery-analysis)
+
+About 100,000 orders from Olist in Brazil. Orders on time averaged 4.3 stars and late ones 2.3. In 72% of late orders the seller had actually sent the parcel on time, so chasing sellers wouldn't fix most of it. I'm building the Power BI report for this now.
 
 ### Healthcare
 [Clinical safety checks](https://github.com/ReshmaAnila/clinical-safety-data-quality)
@@ -37,7 +42,5 @@ Reads a UK petition and picks one of seven policy areas. It gets about 9 in 10 r
 [River boat passengers](https://github.com/ReshmaAnila/river-boat-passenger-forecasting)
 
 Predicting how many people will be on board at each stop. The first version used boarding numbers you wouldn't have in advance, so its scores are too kind. The newer code leaves them out.
-
-I'm working on a retail project next, with SQL Server and Power BI.
 
 You can reach me on [LinkedIn](https://www.linkedin.com/in/areshma21).
